@@ -6,12 +6,12 @@ short_title: ✅ Sponsored awards
 
 :::{div}
 :class: dark:hidden
-![A stylized illustration a person balancing their budget.](../images/sponsored_awards.svg)
+![A stylized illustration of a person balancing their budget.](../images/sponsored_awards.svg)
 :::
 
 :::{div}
 :class: hidden dark:block
-![A stylized illustration a person balancing their budget.](../images/sponsored_awards_darkmode.svg)
+![A stylized illustration of a person balancing their budget.](../images/sponsored_awards_darkmode.svg)
 :::
 
 # What are sponsored awards?
