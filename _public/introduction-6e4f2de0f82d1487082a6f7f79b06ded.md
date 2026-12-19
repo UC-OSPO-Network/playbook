@@ -59,10 +59,10 @@ Various definitions of open source sustainability have been proposed (e.g. [OSAO
 
 This book is divided into four sections, which we call the four facets of sustainability, directly inspired by the four facets presented in the [It Takes a Village framework by Lyrasis](https://lyrasis.org/it-takes-a-village/):
 
-* Discoverability
-* Funding
-* Community
-* Product design
+* Discoverability: How people find your project and navigate it once they're there.
+* Funding: How to keep your project going after the initial grant runs out.
+* Community: Making your project inviting and equitable so people will want to join.
+* Product design: Making your codebase and your strategy conducive to collaboration.
 
 ```{image} images/facets_new.svg
 :alt: A diagram showing the four facets of sustainability with decorative pictures above each.
