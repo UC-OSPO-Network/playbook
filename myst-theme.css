@@ -12,7 +12,10 @@ figure.fig-caption-text figcaption p {
 .centered-text {
   text-align: center;
 }
-@font-face {
+.extra-top-padding {
+  padding-top: 2rem; /* Adds space inside the figure border/background */
+  margin-top: 2rem;  /* Adds space outside the figure */
+}@font-face {
   font-family: "Atkinson Hyperlegible";
   font-style: normal;
   font-weight: 400;
@@ -102,6 +105,34 @@ html {
 }
 
 /* ── UCSB campus pages ─────────────────────────────────────────── */
+
+/* Default (Light Mode): hide dark image */
+.only-dark,
+.only-dark img,
+.only-dark picture {
+  display: none !important;
+}
+
+/* Dark Mode: hide light image, show dark image */
+html.dark .only-light,
+html.dark .only-light img,
+html.dark .only-light picture,
+html[data-theme="dark"] .only-light,
+html[data-theme="dark"] .only-light img,
+body[data-theme="dark"] .only-light,
+body[data-theme="dark"] .only-light img {
+  display: none !important;
+}
+
+html.dark .only-dark,
+html.dark .only-dark img,
+html.dark .only-dark picture,
+html[data-theme="dark"] .only-dark,
+html[data-theme="dark"] .only-dark img,
+body[data-theme="dark"] .only-dark,
+body[data-theme="dark"] .only-dark img {
+  display: block !important;
+}
 
 /* Panel background variables */
 :root {
@@ -207,11 +238,6 @@ body[data-theme="light"] {
   overflow: hidden;
   padding: 0;
   position: absolute;
-}
-
-.ucsb-fig-caption-text figcaption {
-  font-weight: normal !important;
-  font-size: 16px !important;
 }
 
 @media screen and (max-width: 480px) {
@@ -826,8 +852,9 @@ footer.article-grid {
 
 /* ── Table captions (services page) ─────────────────────────────── */
 
+/* Scoped to MyST table figures (.fig-table) so image figure captions keep body-text size */
 table caption,
-figcaption,
+figure.fig-table > figcaption,
 .table-caption,
 [class*="TableCaption"],
 .caption-text {
