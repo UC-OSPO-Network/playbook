@@ -7,7 +7,8 @@ project:
     - title: Facet 1 - Discoverability
       children:
         - file: facet1/disco_intro.md
-        - file: facet1/scholarly_preservation.md
+          hidden: true
+        - file: facet1/findability.md
         - file: facet1/documentation.md
         - file: facet1/licensing.md
     - title: Facet 2 - Funding
