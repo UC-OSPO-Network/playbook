@@ -10,6 +10,8 @@ To ensure that this subproject's branding, layout, and global navigation match t
 
 Any time the core branding images, custom css, or footer.md file changes on [ucospo.net](https://github.com/UC-OSPO-Network/ucospo.net), this playbook repository should be manually "synced" to pull down a copy of all those assets. This should be a very infrequent occurrence.
 
+Any time you update playbook-specific images or CSS, you should also run a sync.
+
 Run `make sync` to download the global footer, core CSS, and brand images (logos, favicons) from the ucospo.net repository. The Makefile uses sed to edit the paths in footer.md to be relative to this repo instead of the ucospo.net repo.
 
 ---

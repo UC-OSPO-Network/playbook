@@ -10,3 +10,7 @@ figure.fig-caption-text figcaption p {
 .centered-text {
   text-align: center;
 }
+.extra-top-padding {
+  padding-top: 2rem; /* Adds space inside the figure border/background */
+  margin-top: 2rem;  /* Adds space outside the figure */
+}
