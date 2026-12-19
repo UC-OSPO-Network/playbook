@@ -105,6 +105,8 @@ You may feel tempted to skip straight to facet #2, Funding. While the facets can
 
 Things looked grim for PROJECT1 in 2020, but they did not simply throw up their hands in despair. They tried a lot of things, and we’ll keep returning to their sustainability experiments throughout this book. UC is a treasure trove of expertise on academic open source innovation, having spurred billion-dollar open source projects such as Ceph and Databricks, as well as countless smaller projects that are nevertheless having a big impact. We interviewed UC creators and maintainers who’ve been through the wringer: projects big and small, young and old, software and hardware. We will share their secrets for success, as well as our observations on how AI is changing the way academic open source projects operate. While our conversations with UC creators were wide-ranging, ultimately we sought to get to the bottom of one fundamental question: what makes academic open source thrive?
 
+> What makes academic open source thrive?
+
 ```{hint} What is open source?
 Many people–including academic creators–assume "open source" simply means projects whose code or hardware designs are available online. In reality, publicly posted code is still under the creator's copyright. Without a license, others cannot legally run, modify, or share it. While about 97% of licensed academic code uses an open source license, only 30% of academic code has a license at all, leaving 70% legally ambiguous and difficult to reuse or commercialize ([https://doi.org/10.48550/arXiv.2506.18359](https://doi.org/10.48550/arXiv.2506.18359)).
 
