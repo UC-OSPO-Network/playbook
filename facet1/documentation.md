@@ -1,3 +1,7 @@
+---
+short_title: ✅ Documentation
+---
+
 # Documentation
 
 ```{image} ../images/documentation.svg
@@ -95,3 +99,22 @@ LLMs.txt is an emerging standard that makes it easier for LLMs to navigate throu
 Want to learn more about documentation? Check out these related resources.
 :::
 ::::
+
+* [Awesome Docs (GitHub)](https://github.com/testthedocs/awesome-docs)
+  * A community-curated directory of documentation tools, static site generators, linters, style guides, and best practices.
+
+* [Diátaxis](https://diataxis.fr/)
+  * A systematic, lightweight framework for authoring and organizing technical documentation around four distinct user needs: tutorials, how-to guides, reference, and explanation.
+
+* [docToolchain](https://doctoolchain.org/docToolchain/v2.0.x/)
+  * An open source collection of scripts and tools built around AsciiDoc and jBake that streamlines creating, maintaining, and publishing docs-as-code workflows.
+
+* [Producing Open Source Software: Documentation](https://producingoss.com/en/producingoss.html#documentation)
+  * A chapter in Karl Fogel's foundational open source handbook outlining practical guidance on making user and developer documentation available and effective for a project.
+
+* [The Birdaro Training Program: Working with OS Projects to Reduce Their Documentation Debt (Part 1)](https://www.cscce.org/2026/05/26/the-birdaro-training-program-working-with-os-projects-to-reduce-their-documentation-debt-part-1/)
+  * Reflections from the Birdaro training program for open source projects on creating community playbooks.
+
+* [The Birdaro Training Program: Working with OS Projects to Reduce Their Documentation Debt (Part 2)](https://www.cscce.org/2026/05/26/the-birdaro-training-program-working-with-os-projects-to-reduce-their-documentation-debt-part-2/)
+  * See above.
+
