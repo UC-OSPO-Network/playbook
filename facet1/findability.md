@@ -19,6 +19,9 @@ short_title: ✅ Findability
 :class: hidden dark:block
 ```
 
+```{caution} Work in progress
+Anecdotes from interviewees have been anonymized while we finalize the the text of the playbook. Thank you for your patience as we conduct our work in the open!
+```
 
 Like many open source projects, PROJECT2 began with an itch that only a developer could scratch. In this case, that developer was NAME2....
 
