@@ -20,18 +20,12 @@ short_title: ✅ Findability
 ```
 
 ```{caution} Work in progress
-Anecdotes from interviewees have been anonymized while we finalize the the text of the playbook. Thank you for your patience as we conduct our work in the open!
+For the sake of anonymity, this chapter's opening is a placeholder containing a summary of key lessons from one or more interviews. Thanks for your patience as we work in the open!
 ```
+<div style="height: 2rem;"></div>
+Like many open source projects, PROJECT2 began with a developer trying to solve a colleague’s recurring frustration. As the software started gaining outside interest, it went through a couple of early name changes before the team settled on a title that felt practical at the time.
 
-Like many open source projects, PROJECT2 began with an itch that only a developer could scratch. In this case, that developer was NAME2....
-
-“I'm a complainer,” NAME3 jokes, “and NAME2 is a doer.”... So NAME2 got to work. …
-
-The new software needed a new name. NAME2 originally called it PROJECT2.2. NAME3 recalls, “USERS COMPLAINED ABOUT THE NAME.” So as the new project began to take off, … it needed a new name. Again. The team finally landed on PROJECT2, BECAUSE REASONS.
-
-Hindsight is 20/20: PROJECT2 turned out to be PROBLEMATIC... IN ANOTHER SITUATION, NAME4 says, “QUOTE ABOUT THE NAME” (LINK).
-
-Nevertheless, PROJECT2 had gained traction, surpassing NUMBER OF users in YEAR, and to this day being a core component of PROJECT2.3. So the team kept the name, and the project remains PROJECT2.
+In hindsight, that name came with unintended drawbacks—creating friction and confusion for new audiences as the community grew. By the time those issues became clear, however, the project had already built significant momentum and become deeply embedded in a broader ecosystem. Renaming it would have meant disrupting existing users and losing hard-won visibility, so the maintainers chose to keep the name as it was.
 
 # Brand recognition
 
