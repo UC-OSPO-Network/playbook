@@ -14,13 +14,13 @@ short_title: ✅ Introduction
 Anecdotes from interviewees have been anonymized while we finalize the the text of the playbook. Thank you for your patience as we conduct our work in the open!
 ```
 
-The PROJECT1 team is driven by an ambitious mission: MISSION. “The PROBLEM is a huge problem,” says NAME1, Director of PROJECT1. “ADDITIONAL COMMENT ON THE PROBLEM.”
+The PROJECT1 team is driven by an ambitious mission: MISSION. “The PROBLEM is a huge problem,” says NAME1, JOB TITLE FOR PROJECT1. “ADDITIONAL COMMENT ON THE PROBLEM.”
 
-PROJECT1 provides... [FEATURES]... [IMPACT]
+PROJECT1 provides... FEATURES... IMPACT
 
 PROJECT1’s ambitious vision has always been an asset, attracting FUNDING and a vibrant, energized community. From YEAR to YEAR, the PROJECT1 project grew quickly, funded by FUNDER. This funding not only went toward code development, but also robust community activities, including ACTIVITIES. While the team had a sustainability plan from the beginning, they’d hoped that FUNDING SOURCE would always be a significant source of funding.
 
-But continued grants did not materialize. By YEAR, the PROJECT1 team had no funds with which to maintain the infrastructure they’d spent YEARS years building, let alone expand it. Meanwhile, with no budget for community events, their in-person meetings were replaced by Zoom gatherings. These Zoom meetings lacked the same energy the in-person events had had. “QUOTE ABOUT MOVE TO ZOOM,” says NAME1.
+But continued grants did not materialize. By YEAR, the PROJECT1 team had no funds with which to maintain the infrastructure they’d spent YEARS years building, let alone expand it. Meanwhile, with no budget for community events, their in-person meetings were replaced by virtual gatherings. These virtual meetings lacked the same energy the in-person events had had. “QUOTE ABOUT MOVE TO ONLINE,” says NAME1.
 
 This problem was compounded by… ADDITIONAL PROBLEM. The future of PROJECT1 looked uncertain, if not downright grim.
 
