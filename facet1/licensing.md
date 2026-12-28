@@ -11,73 +11,67 @@ short_title: ✅ Licensing at UC
 ```
 
 *This guide is not meant to provide legal advice or replace consulting with an attorney or other professional. The information contained in this guide is provided for informational purposes only, and should not be construed as legal advice on any subject matter. The contents of this guide contain general information and may not reflect current legal developments or address your situation. If you require legal advice, please consult with your attorney. No attorney-client relationship is created between you and the authors of this guide or University of California.*
-<br>
-<br>
-<br>
 
-Once a user has discovered your codebase, they will (or should) next look for your license. A software license describes the terms and conditions under which a user can use, modify, and/or distribute a piece of software. Under the intellectual property laws of the United States and many other countries, no one can legally use your code without a valid license. Without a license, others may bypass your work in favor of more clearly licensed alternatives, with the recognition and benefits of community collaboration going to that project instead of yours.
 
-Choosing a license is not always as simple as choosing the one that sounds good to you. The UC Regents and/or your grant funder may have ownership interest in code you author and **may require a certain type of license**. Prior to releasing any code, you must ensure that applicable UC policies or grant requirements are followed. This is discussed in more depth below.
-
-It is generally accepted that the Open Source Initiative (OSI) stewards the [definitive list of open source licenses](https://opensource.org/licenses). Therefore, to be considered open source, your software and its dependencies must have OSI-approved licenses.
-
-A thorough treatment of open source licensing is beyond the scope of this handbook. Rather than try to provide a systematic overview of open source licensing, we will focus on aspects of it that are particularly relevant to the UC researcher, addressing common scenarios and key policies. We refer to several more systematic overviews in the references section.
-
-# When is the right time to "go open source"?
-
-There is no one-size-fits-all answer to the question of when to go open source. Whether private, public, or public and unlicensed, every choice entails risk! Since there is no way to predict the future, there is no way to be certain what license will ultimately serve you best. However, we can offer guidelines to help you make a sensible choice.
-
-```{list-table} Quick guide to timing your licensing
-:header-rows: 1
-
-* - Strategy
-  - Pros
-  - Cons
-* - <br>Keep code private
-  - - A sense of safety and security that no one will steal your ideas
-    - Retain flexibility in case you wish to commercialize code later
-    - Unlikely to leak sensitive data
-  - - May deter potential users who, without source code, have no means to troubleshoot errors
-    - May shed suspicion on your research results due to hidden methods
-    - Possible failure to comply with funder or publisher policies re: open source
-    - Poor design practices become habitual
-    - Even publishing a paper without publishing your code may still impact your ability to file a patent later
-* - <br>Make code open source early
-  - - Makes the project findable to potential collaborators
-    - Helps users see the value of your product by letting them tinker with it
-    - Public exposure encourages clean code and documentation
-    - Builds trust of potential users, sponsors, and collaborators
-    - Required by many publishers and federal funding agencies
-  - - Possibility of getting scooped academically or beaten to the market
-    - May be more difficult to commercialize code (though being open source can be a business advantage)
-    - May result in loss of patent rights, if released prior to filing a patent application
-    - May deter investors who want stronger intellectual property (IP) protections
-    - Rapid public code iteration could result in accidental security leaks
-* - <br>Don’t license the code
-  - - Easy
-    - Retain flexibility in case you wish to commercialize code later
-  - - Possibility of getting scooped academically or beaten to the market
-    - May deter potential collaborators, who legally cannot modify or even use the code
-    - May “pollute” a codebase that contains a mix of licensed and unlicensed components
-    - May look “unprofessional” to potential partners
+```{caution} Work in progress
+For the sake of anonymity, this chapter's opening is a placeholder containing a summary of key lessons from one or more interviews. Thanks for your patience as we work in the open!
 ```
+<div style="height: 2rem;"></div>
 
-Many people develop in the open without a license, and then add an open source license later. Others begin developing in private, but then open up the code later. Still others add an open source license on day one. While there are no right or wrong answers, we are inclined to recommend coding in the open from day one, either with an open source license or with no license at all _unless_ you are likely to seek patent protection for your ideas in the future. Publishing your invention may constitute a public disclosure and may therefore disqualify the invention from being patented. While the United States grants a 1 year grace period from publication to file a patent, many foreign countries do not allow a grace period. If you feel you have a patentable idea, contact your TTO.
+When UC researchers talk about open-source licensing, two contrasting patterns come up again and again: the informal path and the by-the-book path.
 
-In other words, a key risk of coding in the open is that you may lose the ability to patent your code. However, typically, software is not patented anyway. It’s expensive and difficult to meet all the patent requirements. Software is more commonly protected by copyright, which protects the expression of an idea, meaning two people can invent the same feature but if they implement (i.e. express) the idea differently, then both implementations can be copyrighted.
+On the informal path, a lab builds a promising tool, picks a permissive license on its own, and releases it directly into an existing open-source community without ever consulting the Technology Transfer Office (TTO). In rare cases, everything aligns—the project gains rapid adoption, attaches itself to a larger community, and becomes successful enough that the university never questions how it was released. Looking back, researchers who took this route often feel that waiting for standard institutional approval would have killed the project's momentum before anyone adopted it.
 
-Coding in the open from day one encourages good practices, including protecting secrets, keeping conversations public, and generally not making too many "embarrassing" decisions (e.g., messy code)–because it’s public. Coding in private can encourage bad practices like limited documentation, lack of modularity, inaccessibility, and mixing of sensitive and non-sensitive information, which can become entrenched and difficult to reverse later.
+The problem is that this path relies heavily on luck. Selecting a license without regard to university policy carries real legal and institutional risk.
 
-# How to choose a license?
-Choosing from among the available open source and non-open source licenses is complex. A full treatment of this topic is beyond the scope of this article, and perhaps beyond any single document or flowchart. A few rules of thumb are almost universally true:
+Because of that risk, many researchers choose the by-the-book path: disclosing their software to the TTO from the start and following university procedure. Historically, however, doing the right thing hasn't always been easy. Because traditional TTO workflows were built around patents rather than open-source software, researchers have sometimes run into major delays or licensing terms that didn't fit how open-source communities actually operate. Even when those projects eventually worked through the hurdles and succeeded, the process left many creators frustrated.
 
-1.	Use software licenses for software. Use non-software licenses (such as Creative Commons licenses) for non-software works (such as documentation).
-2.	Never attempt to write your own software license.
-3.	Stick to the most common open source licenses (e.g., MIT, the BSD licenses, Apache 2.0, the Mozilla Public License, GNU LGPL, the GNU GPL licenses, and AGPL). Do not use quirky or unusual licenses.
+Despite how different these two experiences feel, they point to the same core lesson for anyone building open-source software inside a university: the fastest way to grow is to attach your project to a larger, existing community—and your license can make or break that partnership.
 
-While these rules of thumb apply to any software developer, your choices as a UC researcher are further shaped by university IP policies. For works owned by the UC Regents or resulting from funded research, you must consult with your TTO. The UC Regents have created an [OSS Chart](https://security.ucop.edu/resources/open-source-software-licensing.html) of recommended open source licenses for different use cases. The Apache and GPLv3 variants are patent granting licenses and are disfavored when releasing code. Please consult with the OSS Chart and the OSS Chart Companion when considering licenses.
+Proper licensing is critical for long-term collaboration. If you bypass university policy, you expose yourself and your project to unnecessary risk. At the same time, if you accept a restrictive license that clashes with community norms, you can accidentally alienate the very contributors you are trying to attract. For the best chance of success, your license must be compatible with both your community's goals and university policy.
 
-## Copyright ownership at UC
+UC has improved its support for open source in recent years. The university has released more guidance for open-source creators, and the UC OSPO Network has raised institutional awareness of non-traditional technology transfer pathways. Nevertheless, UC’s processes are still not perfect. Both UC and the UC OSPO Network are striving to keep up with fast-moving trends and developments in this space, while also protecting the university from unmanageable risk.
+
+By presenting what UC can offer with respect to licensing, we hope this chapter will empower you to use UC resources wisely, and to understand why the policies are what they are. With this knowledge, you can engage in more productive discussions with your TTO, instead of getting frustrated and circumventing them. In our experience with TTO personnel, they are genuinely looking for win-win solutions.
+
+# The licensing decision flow
+All decisions about licensing should be made in partnership with your TTO. The purpose of this guide is not to replace the TTO, but to help you understand when and why you should talk to your TTO, and to help you prepare for a productive conversation.
+
+When choosing a license for software or hardware you’ve created, the typical decision flow looks something like this:
+1. Disclose your invention
+2. Assess patentability and existing patents
+3. Determine copyright ownership
+4. Agree upon project goals
+5. Choose a licensing scheme
+
+A thorough treatment of open source licensing is beyond the scope of this book. Rather than try to provide a systematic overview of open source licensing (e.g. permissive vs. copyleft), we will focus on these above steps, and how they work at UC. We refer to several more systematic overviews in the references section.
+
+## Step 1: Disclose your invention
+
+Many researchers seem to believe that the TTO only exists to assist with commercialization, and if they are not interested in commercialization, then they have no need for the TTO. This is untrue! The TTO exists to assist all researchers, and there’s never a bad time to talk to them. Many TTO personnel, as well as the UC OSPO Network, are happy to provide consultations, even about small things. If the idea of reaching out to your TTO is intimidating, feel free to reach out to the UC OSPO Network first. We can then introduce you to the TTO and help explain your situation to them.
+
+In some cases, you may be _required_ to contact your TTO. Inventions to which the university might own the intellectual property (IP) must be disclosed to your TTO. This includes [any invention that was created with university funds, facilities, or support, and/or anything that was created within the scope of employment of a UC employee](https://www.ucop.edu/research-policy-analysis-coordination/policies-guidance/intellectual-property/patent-policy-faqs.html) (with some exceptions). Of course, it is unrealistic to file an invention disclosure for every handout, slide deck, or Python script you produce at work. Therefore, a realistic rule of thumb is to ask whether the project might be useful to people outside your own team. If so, then you are legally obligated to disclose the invention to your TTO. Even if you don’t want to commercialize the software, somebody else might want to, and you could ultimately face legal consequences for failing to disclose the invention.
+
+In some cases, the TTO might simply look over your materials, ask you some questions, and then give you a thumbs up to proceed with your desired licensing plan. In other cases, they may ask you to fill out an invention disclosure form. You can see an example disclosure form from UC Berkeley’s Intellectual Property & Industry Research Alliances office [here](https://ipira.berkeley.edu/researchers/intellectual-property-protection/software-disclosures). These forms typically ask for 5 things:
+* A summary of the invention
+* Your co-authors
+* Your funding sources
+* The project’s dependencies
+* The project’s commercial potential
+
+Your TTO and the UC OSPO Network can help you determine these fields if you are unsure about them. For example, we have software tools that will analyze your dependencies, dig out the licenses, and determine the terms under which you can redistribute that code.
+
+## Step 2: Assess patentability
+
+Often the first question the TTO will want to resolve is whether your project contains patentable material. If you and your TTO agree that there is nothing patentable in the project, that tends to simplify matters. If there is patentable material, this need not be a roadblock, but it will need to be a conversation.
+
+Research hardware is more likely to be considered patentable material than research software. Additional key indicators of patentability are that the invention solves a specific technical problem with a technical solution; produces an unexpected or non-obvious result; replaces a known trade-off; can be described with concrete, reproducible architecture; and has not been publicly disclosed. Your TTO can help you assess whether your invention meets these criteria.
+
+Software patents are less common than hardware patents. Obtaining a software patent entails meeting somewhat stricter requirements. Software is more commonly protected by copyright. Copyright protects the expression of an idea, meaning two people can invent the same feature but if they implement (i.e. express) the idea differently, then both implementations can be copyrighted. When we talk about software licensing, we are generally referring to copyright.
+
+Nevertheless, software patents do exist and they are important in many industries. If your invention might be patentable, your TTO will probably instruct you to keep your work private until an agreement about the intellectual property can be reached. If this happens, just follow their instructions and reach out to the UC OSPO Network if you feel that the process is taking too long or is in some other way unacceptable. Usually, in our experience, the TTO is happy to comply with your wishes for how the intellectual property will be handled.
+
+## Step 3: Determine copyright ownership
 
 ```{image} ../images/copyright.svg
 :alt: A stylized illustration of a person holding a document that says "Copyright Regents of the University of California".
@@ -85,48 +79,72 @@ While these rules of thumb apply to any software developer, your choices as a UC
 :align: center
 ```
 
-You may not necessarily have the right to license your code as you wish. In fact, it’s very likely that you don’t, unless you are [a student producing work for a class](https://www.ucop.edu/research-policy-analysis-coordination/policies-guidance/intellectual-property/intellectual-property-as-a-student-at-the-university-of-california-faq.html). The Intellectual Property (IP) rights likely belong to the UC Regents; see the UC’s [Copyright Policy](https://copyright.universityofcalifornia.edu/resources/copyright-ownership.html) and [Patent Policy](https://www.ucop.edu/innovation-transfer-operations/innovation/training-and-education/uc-patent-policy.html) to learn more. You can can choose your own software license only if you own the copyright rights to your work, as described in the UC Copyright Policy. In that case, you would put your own name in the license. In other cases, you would change the licensor name to “Regents of the University of California”, unless otherwise directed by the TTO.
+It’s very likely that you don’t have the right to license your code however you wish, unless you are [a student producing work for a class](https://www.ucop.edu/research-policy-analysis-coordination/policies-guidance/intellectual-property/intellectual-property-as-a-student-at-the-university-of-california-faq.html). The IP rights likely belong to the UC Regents; see the UC’s [Copyright Policy](https://copyright.universityofcalifornia.edu/resources/copyright-ownership.html) and [Patent Policy](https://www.ucop.edu/innovation-transfer-operations/innovation/training-and-education/uc-patent-policy.html) to learn more. You can choose your own license only if you own the copyright rights to your work, as described in the UC Copyright Policy. In that case, you would put your own name in the license. For work you produced as a UC researcher, you would change the licensor name to “Regents of the University of California”, unless otherwise directed by the TTO.
 
-Since every project is different, licensing is a question best discussed with your campus TTO and the UC OSPO Network. However, many academics may feel reluctant to do so. Here are some questions to consider if you’re not sure whether you should talk to your TTO:
+Your funder may also have some intellectual property rights to your work, regardless of whether they are a foundation, company, or the government. They may not be willing to release those rights to you. On the other hand, your sponsor may have stipulated that the code must be made open source. Your TTO and Sponsored Projects Office can help you understand your funder obligations.
 
-- **Might your project have broad utility or commercial potential?** Inventions to which the university might own the IP must be disclosed to your TTO. This includes any invention that was created with university funds, facilities, or support, and/or anything that was created within the scope of employment of a UC employee (https://www.ucop.edu/research-policy-analysis-coordination/policies-guidance/intellectual-property/patent-policy-faqs.html) (with some exceptions). Of course, it is unrealistic to file an invention disclosure for every handout, slide deck, or Python script you produce at work. Therefore, a realistic rule of thumb is to ask whether the project might be useful to people outside your own team. If so, then you are legally obligated to disclose the invention to your TTO, and you should discuss licensing options with them. Even if you don’t want to commercialize the software, UC might want to, or a third party might want to, and you could ultimately face legal consequences for failing to disclose the invention.
-- **Do you have any obligations to your sponsor?** Your sponsor (i.e. funder) may have some intellectual property rights to your work, regardless of whether they are a foundation, company, or the government. They may not be willing to release those rights to you. On the other hand, your sponsor may have stipulated that the code must be made open source. Your TTO and SPO can help you understand your rights and sponsor obligations.
-- **Is the work finished?** Your campus TTO cannot release copyright ownership of the work back to you if the work is still ongoing (according to the UC Copyright Policy), and depending on the project’s status, they may advise you to hold off on licensing your work.
-- **Do you have the rights to modify and/or redistribute all of your dependencies under a license of your choosing?** If your software has a large number of dependencies with a variety of licenses–or if you’re not sure whether this is the case–then you should probably talk to your OSPO or TTO. We have software tools that will analyze your dependencies, dig out the licenses, and determine the terms under which you can redistribute that code.
-- **Were you the sole inventor, or was it a collaborative effort?** If other individuals helped you create the software, then you all must consider these questions together with your TTO and/or OSPO.
-- **Are you confident that your software is not already part of another product for which UC has issued an exclusive license?** This has actually [happened before](https://security.ucop.edu/files/documents/resources/guide-to-managing-open-source-software.pdf).
-- **Are you confident that your campus TTO will agree that it’s in the best interest of UC to release your work under an open source license?** This is ultimately the crucial question. Patenting and commercializing new technologies is part of UC’s mission of sharing research outcomes with the public. Consider if there is any patentable material in your code or documentation. Do not put a license on your repository unless you are sure the answer to this question is “yes”.
+You may have contributors and collaborators who also have copyright ownership in the project. If you are working with colleagues at other universities, national labs, or companies, their institutions may own the IP for the code they write. That means you cannot unilaterally choose or change the project’s license without their sign-off, and your TTO may need to coordinate an inter-institutional agreement with theirs. As your project grows and you begin accepting outside contributions, it’s also worth setting clear terms up front. Most open source projects rely on an [“inbound = outbound” model](https://todogroup.org/resources/guides/a-guide-to-outbound-open-source-software/#legal-and-governance-considerations) (meaning contributions are automatically submitted under the same license as the project), while larger or more complex projects sometimes use a Developer Certificate of Origin (DCO) or a Contributor License Agreement (CLA). Your TTO and the UC OSPO Network can help you figure out which approach makes sense for your team.
 
-We believe that open source is the best way to share and build on discoveries, and it is also more effective than strong IP-based business models that prioritize profit and secrecy over community and transparency. However, rushing into an open source license could make it difficult to sustain your project, especially if parts of that codebase might reasonably be considered “extra” features you could charge money for. Commercial open source is big business and can work well (see Facet 2: Funding), but you should choose one or more licenses that support your business model, a decision that requires careful consideration.
+Finally, your project may contain dependencies that have their own terms and conditions. When creating code or an app, developers often include libraries or other code written by third parties. For example, the python package manager or GCC compiler may add or install code that is necessary to compile or run your code. Each of the dependencies is under its own license. This can introduce license compatibility issues.
 
-In addition to your campus TTO, you can also come to the UC OSPO Network if you have questions about open source licensing–even if your campus is not part of the network. We can provide a second opinion, or help you prepare talking points for your interaction with the TTO. The UC OSPO Network is in no way a replacement for your campus TTO; rather, we have overlapping but distinct expertise.
+A license incompatibility occurs when licenses have conflicting requirements. Typically, in open source, a license conflict arises when you include code under a [copyleft](http://opensource.com/resources/what-is-copyleft) open source license or under a closed license. Copyleft licenses require that derivative works (modifications) must be made available under the copyleft license. This is problematic if you wish to use a more permissive license like the BSD or MIT which allows users to choose the license they wish to use with their derived work. (And of course, if you don't like the idea of somebody doing whatever they want with your code--including selling it--then open source may not be for you.)
 
-# Dependencies
+It’s important to know what dependencies are included with your code and the licenses of those dependencies. This includes code that is compiled into your code. If you are unsure if there are license incompatibilities or unsure how to comply with the license terms of your dependencies, you can reach out to your TTO or the UC OSPO Network. We have software tools that will analyze your dependencies, dig out the licenses, and determine the terms under which you can redistribute that code.
 
-When creating code or an app, developers often include external components (like libraries, modules or packages) written by third parties. For example, the python package manager or GCC compiler may add or install code that is necessary to compile or run your code. Each of the dependencies is under its own license.  This can introduce license compatibility issues.
+```{tip} Licensing and generative AI
+If you are using generative AI tools to help write code for your own open source project, you are stepping into one of the most unsettled areas of software licensing today. Adding AI-generated code to your codebase currently raises two major legal dilemmas:
+* Copyright ownership: Open source licensing relies on copyright, and U.S. Copyright Office guidance maintains that [works created entirely by AI without meaningful human authorship cannot be copyrighted](https://www.copyright.gov/newsnet/2025/1060.html). If you don’t hold copyright over a piece of code, it is unclear whether you can legally license it, and where the line falls for human-edited, AI-assisted code is still largely unclear.
+* Hidden license obligations: Because coding models are trained on massive amounts of existing code, they can occasionally generate snippets that closely resemble code under copyleft or proprietary licenses. Unlike traditional third-party packages, these snippets don't come with a manifest or license file, making potential license conflicts difficult to detect.
 
-A license incompatibility occurs when licenses have conflicting requirements. Typically, in open source, a license conflict arises when you include code under a [copyleft](http://opensource.com/resources/what-is-copyleft) open source license or under a closed license. Copyleft licenses require that derivative works (modifications) must be made available under the copyleft license. This is problematic if you wish to use a more permissive license like the BSD or MIT which allows users to choose the license they wish to use with their derived work. Under a permissive license, a user may take your code and combine it with proprietary code, and license the derivative work under a license of their choosing, including under a commercial license.
+Courts, policymakers, and the broader open source community are still actively working through these questions, and clear legal precedent does not yet exist. The UC OSPO Network and university TTOs are watching this conversation closely. If AI-generated code makes up a significant part of your project, flag it early when you talk to your TTO so they can help you navigate the latest university guidance.
+```
 
-It’s important to know what dependencies are included with your code and the licenses of those dependencies.  This includes code that is compiled into your code.
+## Step 4: Agree upon project goals
+While it may sound simple, this step is often the trickiest. Steps 1-3 are about figuring out who belongs at the discussion table. This step is about actually having the discussion.
 
-If you are unsure if there are license incompatibilities or unsure how to comply with comply with the license terms of your dependencies, you can reach out to your TTO or the UC OSPO Network.
+In a way, this whole book is about helping you and your team agree on your project goals. Consider the different funding models presented in facet 2 and contribution models presented in facet 4. Do you have the passion and the bandwidth to keep this project afloat? If yes, where will your users, contributors, and sponsors come from? If no, would you be happy to pass it off to someone else? Are you interested in commercializing the technology yourself? How would you feel if someone else set out to commercialize it? We call these sustainability conversations and both the UC OSPO Network and your TTO will be happy to have them with you. Ultimately, your license is not a sustainability strategy. It should be deliberately chosen to support your sustainability strategy.
+
+## Step 5: Choose a licensing scheme
+
+Many folks try to do this step first. As we have illustrated in this workflow, the question of which license(s) actually comes last, after you have sorted out the who and the why.
+
+When choosing a license, a few rules of thumb are almost universally true:
+
+* Use software licenses for software. Use non-software licenses (such as Creative Commons licenses) for non-software works (such as documentation).
+* Never attempt to write your own software license.
+* Stick to the most common open source licenses (e.g., MIT, the BSD licenses, Apache 2.0, the Mozilla Public License, GNU LGPL, the GNU GPL licenses, and AGPL). Do not use quirky or unusual licenses.
+
+While these rules of thumb apply to any software developer, your choices as a UC researcher are further shaped by university IP policies. For works owned by the UC Regents or resulting from funded research, you must consult with your TTO. The UC Regents have created an OSS Chart of recommended open source licenses for different use cases. The Apache and GPLv3 variants are patent granting licenses and are disfavored when releasing code. Please consult with UC’s [OSS Chart and the OSS Chart Companion](https://security.ucop.edu/resources/open-source-software-licensing.html) when considering licenses.
+
+Depending on your project, you may end up with a licensing scheme rather than a single license. For instance, you might use different licenses for your code, documentation, and datasets. You can even have multiple licenses within the code itself: if you directly reuse someone else’s code, its license terms may require you to release those lines, that file, or even your entire codebase under a specific license. In cases like this, you may need a LICENSES folder instead of a single LICENSE file, containing the full text of each license along with a note explaining how they apply.
+
+We refer you to the references at the end of this chapter for advice on choosing a license, and please come talk to us or your TTO to learn more!
+
+
+
+
+
+
+
 
 # Modifying (Contributing to) an Existing Open Source Project
 
 There may be times when you wish to contribute to an open source project. You may want to fix a bug, add a feature, or otherwise get involved.
 
-Before you contribute, you need to determine: (1) who (you or UC Regents or research funder) owns the proposed contribution and (2) if the project license is acceptable to you.
+Before you contribute, you need to determine: (1) who (you or UC Regents or your research funder) owns the proposed contribution and (2) if the project license is acceptable to you and the copyright owner.
 
-If you own the code, you are free to contribute, but you should consider whether the project’s license is acceptable to you. As noted above, open source license can run the gamut from permissive to strong copyleft. Consider how you want your contribution used, and whether you are required to grant patent rights. In addition, you should check to see if there is a separate contributor agreement. Some projects have a separate agreement or require a Certificate of Orgination.
+If you own the code, you are free to contribute, but you should consider whether the project’s license is acceptable to you. Consider how you want your contribution used, and whether you are required to grant patent rights. In addition, you should check to see if there is a separate contributor agreement. Some projects have a separate agreement or require a Developer Certificate of Orgin.
 
 If the contribution is owned by the UC Regents, then you will need to consider:
-1. Whether the project license is considered low risk by UC Regents (see UCOP's [OSS Chart and the OSS Chart Companion](https://security.ucop.edu/resources/open-source-software-licensing.html)) and
-2. Whether there is high value or patentable material in the contribution. Both should be considered before contributing. Even if the license is low risk, if you are contributing a new feature or module that contains a novel method to implement that feature (for example a new security feature), you or the University may want to patent that feature. Generally, contributing a small bug fix (that does not add a new feature) under a low risk license is not an issue. If you wish to contribute to a project that is under a high or moderate risk license, you should reach out to your TTO.
+1. Whether the project license is considered low or high risk by UC Regents (see UCOP's [OSS Chart and the OSS Chart Companion](https://security.ucop.edu/resources/open-source-software-licensing.html)) and
+2. Whether there is high value or patentable material in the contribution.
+
+Both of these factors should be considered before contributing. Even if the license is low risk, if you are contributing a new feature or module that contains a novel method to implement that feature (for example a new security feature), you or the University may want to patent that feature. Generally, contributing a small bug fix (that does not add a new feature) under a low risk license is not an issue. If you wish to contribute to a project that is under a high or moderate risk license, you should reach out to your TTO.
 
 If the code is a result of work done under a research grant, you must contact your TTO.  Research grants often come with conditions on how research results may be licensed/disclosed.
 
 # Trademarks
-While copyright licensing typically governs reuse of code, your project’s style assets such as a name and logo are governed by trademark law. Securing a trademark can help users differentiate between your product and competitors who build on it. For example, Elastic, creators of Elasticsearch, sued Amazon for trademark infringement over such products as “Amazon Elasticsearch Service”. Whatever funding model you choose for your project, your brand identity is one of your most valuable assets.
+While copyright licensing typically governs reuse of code, your project’s style assets such as a name and logo are primarily governed by trademark law. Securing a trademark can help users differentiate between your product and competitors who build on it. For example, Elastic’s 2019 lawsuit against Amazon centered on trademark infringement and false advertising over offerings such as “Amazon Elasticsearch Service” and “Open Distro for Elasticsearch”. Whatever funding model you choose for your project, your brand identity is one of your most valuable assets.
 
 Newer projects choosing a project name and/or logo should do their due diligence first. Make sure that the project name is not already trademarked by another organization, and does not mean something unexpected in another language. Unless directed otherwise by your TTO, do not include "UC" or other UC trademarks, as this may cause confusion or limit what you can do with it. Your campus TTO can help you search existing trademark databases to check whether your project name is already trademarked.
 
