@@ -14,9 +14,10 @@ project:
     - title: Facet 2 - Funding
       children:
         - file: facet2/funding_intro.md
+          hidden: true
         - file: facet2/sponsored_projects.md
         - file: facet2/nonprof_fiscsponsor.md
-        - file: facet2/sharedres_feeforserv.md
+        - file: facet2/institutional_support.md
         - file: facet2/entrepreneurship.md
     - title: Facet 3 - Community
       children:
