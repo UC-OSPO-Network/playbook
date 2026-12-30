@@ -17,16 +17,13 @@
     <loc>http://pre.render/facet1/licensing</loc>
   </url>
   <url>
-    <loc>http://pre.render/facet2/funding-intro</loc>
-  </url>
-  <url>
     <loc>http://pre.render/facet2/sponsored-projects</loc>
   </url>
   <url>
     <loc>http://pre.render/facet2/nonprof-fiscsponsor</loc>
   </url>
   <url>
-    <loc>http://pre.render/facet2/sharedres-feeforserv</loc>
+    <loc>http://pre.render/facet2/institutional-support</loc>
   </url>
   <url>
     <loc>http://pre.render/facet2/entrepreneurship</loc>

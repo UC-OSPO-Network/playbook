@@ -1,11 +1,11 @@
 :::{div}
 :class: dark:hidden
-![Embedded text reads: The UC OSPO Network Sustainability Playbook: A guide to open source project sustainability for academic maintainers. Beside this text is the UC OSPO Network logo, modified so that it appears to be holding an umbrella.](images/umbrella_logo_w_text.svg)
+![Embedded text reads: The UC OSPO Network Sustainability Playbook: A guide to open source project sustainability for academic maintainers. Beside this text is the UC OSPO Network logo, modified so that it appears to be holding an umbrella.](images/umbrella_logo_w_text.png)
 :::
 
 :::{div}
 :class: hidden dark:block
-![Embedded text reads: The UC OSPO Network Sustainability Playbook: A guide to open source project sustainability for academic maintainers. Beside this text is the UC OSPO Network logo, modified so that it appears to be holding an umbrella.](images/umbrella_logo_w_text_darkmode.svg)
+![Embedded text reads: The UC OSPO Network Sustainability Playbook: A guide to open source project sustainability for academic maintainers. Beside this text is the UC OSPO Network logo, modified so that it appears to be holding an umbrella.](images/umbrella_logo_w_text_darkmode.png)
 :::
 
 
