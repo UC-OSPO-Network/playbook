@@ -87,7 +87,6 @@ Academic open source creators are a diverse group. To reflect their varieties of
 :class: dark:hidden
 :class: extra-top-padding
 
-You can skip straight to the [interviews](interviews/jon_balkind.md) if that's what you're here for!
 ```
 
 ```{figure} images/interview_dark.svg
@@ -97,10 +96,8 @@ You can skip straight to the [interviews](interviews/jon_balkind.md) if that's w
 :class: fig-caption-text
 :class: hidden dark:block
 :class: extra-top-padding
-
-You can skip straight to the [interviews](interviews/jon_balkind.md) if that's what you're here for!
 ```
-
+<div style="height: 2rem;"></div>
 You may feel tempted to skip straight to facet #2, Funding. While the facets can be read in any order, we encourage you not to focus exclusively on funding. Plenty of well-funded projects have fizzled out, and plenty of scrappy projects have achieved remarkable success. Some of the projects we interviewed for this book only received their first grant years after achieving a global following. In open source, as in life, money isn’t everything.
 
 Things looked grim for PROJECT1 in YEAR, but they did not simply throw up their hands in despair. They tried a lot of things, and we’ll keep returning to their sustainability experiments throughout this book. UC is a treasure trove of expertise on academic open source innovation, having spurred billion-dollar open source projects such as Ceph and Databricks, as well as countless smaller projects that are nevertheless having a big impact. We interviewed UC creators and maintainers who’ve been through the wringer: projects big and small, young and old, software and hardware. We will share their secrets for success, as well as our observations on how AI is changing the way academic open source projects operate. While our conversations with UC creators were wide-ranging, ultimately we sought to get to the bottom of one fundamental question: **what makes academic open source thrive?**

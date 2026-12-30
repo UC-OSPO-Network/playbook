@@ -32,10 +32,7 @@ project:
         - file: facet4/contribution.md
     - file: conclusion.md
     - file: acknowledgments.md
-    - title: Interviews
-      children:
-        - file: interviews/jon_balkind.md
-        - file: interviews/juan_cobo_betancourt.md
+
 
 site:
   template: book-theme
