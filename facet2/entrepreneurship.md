@@ -10,13 +10,29 @@ short_title: ✅ Entrepreneurship
 :align: center
 ```
 
+```{caution} Work in progress
+For the sake of anonymity, this chapter's opening is a placeholder containing a summary of key lessons from one or more interviews. Thanks for your patience as we work in the open!
+```
+
+One researcher didn't set out to become an entrepreneur. In fact, they had never given it much thought until they were part of a scientific collaboration whose work began attracting unexpected industry attention.
+
+Part of the excitement around the project was precisely that it was open source—a model that disrupted the university technology transfer office’s (TTO) usual workflows. At the time, it was far from clear whether an open source software product emerging from academic research could be commercialized profitably. The researcher wasn’t even sure they wanted to spin off a company.
+
+After years of focusing on their academic field, they suddenly found themselves studying entrepreneurship, complete with its own complex jargon and common pitfalls. Despite early doubts, they moved forward.
+
+Ultimately, both the founder and the venture were successful. They built a model that sold digital services while continuing to support a global community of non-paying users.
+
+Their number one piece of advice to the budding entrepreneur? Collect mentors you can trust. Entrepreneurship is learnable, just like any other field, and they cite those relationships as a major contributor to the project’s success.
+
+Along the way, they learned more than they ever intended to about business models, product-market fit, customer service, and product management. Yet perhaps the most important lesson from the experience was none of these. Most crucially, they learned to trust their own instincts.
+
+# Entrepreneurship at UC
+
 Entrepreneurship, or the commercialization of one’s research, can be one of the most effective ways of delivering a useful technology to society. Many well-known open source companies started as academic projects; in fact, SiFive (/RISC-V), Ceph, DataBricks, Anyscale (/Ray), Inferact (/vLLM), Eucalyptus, and many more companies all got their start at the University of California. Through entrepreneurship, academics can evolve their research-grade prototypes into mature community-backed ecosystems with broad adoption, recognition, and impact.
 
 It has been estimated that 75% of university inventions are never licensed ([Swamidass, 2012](https://doi.org/10.1007/s10961-012-9267-6)), suggesting that many university innovations may not be reaching their commercial potential. University researchers may be reluctant to license their discoveries for a variety of reasons, from simply not being interested, to not having the time, to not knowing how they might benefit from strategic management of their intellectual property.
 
-Entrepreneurship is a spectrum. On one end of the spectrum are the academics who aren’t interested in forming a company, but who are looking for new income streams to fund their research. In the middle are those who do wish to start a company, but want to maintain a light touch–perhaps acting in a scientific advisory board role. On the other end of the spectrum are those who are excited to start and run a business. Often, these latter types are grad students or postdocs who are in a better position to leave academia than faculty are.
-
-We interviewed experienced open source leaders who represent different points on this spectrum. Though open source commercialization is not always easy, plenty of other UC researchers have done it, and you can, too. Whatever sort of role you are looking to play in an open source commercialization effort, the UC OSPO Network has connections and resources to help you along the way.
+Though open source commercialization is not always easy, plenty of other UC researchers have done it, and you can, too. Whatever sort of role you are looking to play in an open source commercialization effort, your TTO and the UC OSPO Network have connections and resources to help you along the way.
 
 ## Licensing your discovery
 
@@ -30,7 +46,7 @@ Most TTOs have historically been primarily concerned with patents and patent lic
 
 UC Legal has signaled its support for open source in various ways. There is a [helpful page on the UCOP website](https://security.ucop.edu/resources/open-source-software-licensing.html) that includes guidelines for managing open source software at UC. Several UCOP legal or UC TTO staff have attended UC OSPO Network events, engaged with the Network in policy discussions, and are excited to expand support for open source innovation at UC. Some TTO staff may feel out of their element when it comes to open source, but there is increasing appreciation for the viability of open source as a commercialization path.
 
-Your TTO and the UC OSPO Network are your partners in the licensing process. Do not attempt to bypass your TTO if you have a potentially commercializable tool, as this can incur serious legal consequences. Your campus TTO should be familiar with the most common open source licenses (e.g., MIT, the BSD licenses, Apache 2.0, the Mozilla Public License, GNU LGPL, the GNU GPL licenses, and AGPL), and may even have their own instruments that can match your goals, such as [UCLA’s non-commercial use licenses](https://tdg.ucla.edu/about/faq/open-source-other-software-sharing-options/licenses-sharing-software-code-non), or UC Berkeley’s [OSS “Good Standing Agreement”](https://ipira.berkeley.edu/open-source-software-startup-program). Your campus TTO can help you choose a licensing strategy that is aligned with your values and your business model.
+Your TTO and the UC OSPO Network are your partners in the licensing process. Do not attempt to bypass your TTO if you have a potentially commercializable tool, as this can incur serious legal consequences. Your campus TTO should be familiar with the most common open source licenses (e.g., MIT, the BSD licenses, Apache 2.0, the Mozilla Public License, GNU LGPL, the GNU GPL licenses, and AGPL), and may even have their own instruments that can match your goals, such as [UCLA’s non-commercial use licenses](https://tdg.ucla.edu/about/faq/open-source-other-software-sharing-options/licenses-sharing-software-code-non). Your campus TTO can help you choose a licensing strategy that is aligned with your values and your business model.
 
 ## Choosing a business model
 
@@ -43,7 +59,7 @@ Many–perhaps most–open source businesses use some variation of **“open cor
 Another business model is **dual licensing**, which traditionally allows users to choose which license works for them. In this case, the free version of the software comes with a strong copyleft license such as AGPL, while the enterprise version comes with a price tag and instead offers enterprise-friendly licensing terms. Oracle’s MySQL is a prominent example of this. Since the rise of cloud computing raised legal disputes that challenged this model, other variants have emerged. Nowadays, **source-available** and **conditional commercial use** licenses, such as the Business Source License, Elastic License, and [Polyform Licenses](https://polyformproject.org/licenses), seem to be more popular than dual licenses. These are technically not open source (see box below).
 
 ```{tip} Source-available licensing at UC
-Discerning readers may have noticed that two of the projects we interviewed for this playbook are technically not open source. AAQ09 use licenses that make the software free and open for non-commercial use (e.g. research), but charge for commercial use. This means they do not meet [OSI's official Open Source Definition](https://opensource.org/osd), which states that a license cannot restrict anyone from using the software in a specific field, such as a business.
+Discerning readers may have noticed that a couple of the projects we interviewed for this playbook are technically not open source. PROJECT and PROJECT use licenses that make the software free and open for non-commercial use (e.g. research), but charge for commercial use. This means they do not meet [OSI's official Open Source Definition](https://opensource.org/osd), which states that a license cannot restrict anyone from using the software in a specific field, such as a business.
 
 Whether you feel like this kind of licensing is a violation of free software ethics is a personal choice. These two projects have found the model moderately useful, though both said the total revenue they bring in from licensing fees is very small. Meanwhile, for better or for worse, most researchers who use, modify, and redistribute the software don't notice that it's technically not open source.
 ```
@@ -81,6 +97,8 @@ While offering many advantages, grants can be time-consuming to apply to and hig
 
 Some advisers steer COSS businesses away from outside equity investors, particularly VCs. COSS businesses do not necessarily capture their full potential profit in the short term, since they give away some of their potential value for free in the form of source code. COSS businesses instead pay off in the long run by cultivating a broad base of users and contributors who are loyal to the project. Not all VCs will appreciate this. If you plan to accept money from VCs, they should understand that for COSS businesses, investment in the open source community is a long-term investment in the product.
 
+AAQ31
+
 ## Starting a COSS business at UC
 
 If you are thinking about starting a COSS business, your campus TTO or the UC OSPO Network is usually your first stop. However, they are far from the only stop. The UC system has extensive resources to help researchers turn academic projects into viable startups.
@@ -93,7 +111,7 @@ Some UC campuses have law schools with **legal clinics** such as the UC Berkeley
 
 Finally, do not overlook the ingenuity of **students** as you establish your business. Students can assist with areas including but not limited to programming, marketing, design, and community management.
 
-The UC OSPO Network, like your TOO, can point you to entrepreneurship resources on your campus. Remember that all UC affiliates can come to the UC OSPO Network with questions, regardless of whether your campus has an OSPO.
+The UC OSPO Network, like your TTO, can point you to entrepreneurship resources on your campus. Remember that all UC affiliates can come to the UC OSPO Network with questions, regardless of whether your campus has an OSPO.
 
 
 (entrep-resources)=
