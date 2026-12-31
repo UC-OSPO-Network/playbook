@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Sustainability self-assessment | UC OSPO Network</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="sustainability-assessment">
+      <h1>Sustainability self-assessment</h1>
+      <p>Choose the response that best describes your project today. This reflection is a starting point for discussion, not a score of your project's worth or a formal evaluation.</p>
+      <p id="assessment-storage-note" class="assessment-note">Your responses are saved in this browser only.</p>
+      <p id="assessment-progress" role="status" aria-live="polite">0 of 12 questions answered</p>
+      <progress id="assessment-progress-bar" max="12" value="0" aria-label="Assessment completion"></progress>
+      <form id="sustainability-assessment-form">
+        <div id="assessment-questions"></div>
+        <div class="assessment-actions">
+          <button type="submit">Show my priorities</button>
+          <button id="assessment-clear" type="button">Clear answers</button>
+        </div>
+      </form>
+      <section id="assessment-results" class="assessment-results" aria-labelledby="assessment-results-title" aria-live="polite" tabindex="-1" hidden>
+        <h2 id="assessment-results-title">Your sustainability snapshot</h2>
+        <p id="assessment-summary"></p>
+        <div id="assessment-facet-results" class="assessment-result-grid"></div>
+        <h3>Suggested next steps</h3>
+        <ol id="assessment-next-steps"></ol>
+        <button id="assessment-download" type="button">Download Markdown summary</button>
+      </section>
+      <noscript>This self-assessment needs JavaScript enabled in your browser. No answers are sent to a server.</noscript>
+    </main>
+    <script src="./assessment.js" defer></script>
+  </body>
+</html>
