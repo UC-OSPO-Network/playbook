@@ -13,6 +13,8 @@ Welcome to the DEMO website for the Sustainability Playbook. We're sharing this 
 
 Most pages are placeholders for now. We'll fill them in as soon as we can!
 
+Not sure where to start? Take the [Sustainability self-assessment](sustainability-assessment.md) to find a practical starting point in the playbook.
+
 Let us know what you think! [Leave an issue](https://github.com/UC-OSPO-Network/playbook) or email us at ospo@library.ucsb.edu.
 
 Illustrations are mostly modified from [undraw.co](https://undraw.co/), created by [Katerina Limpitsouni](https://x.com/ninalimpi).

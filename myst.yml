@@ -1,9 +1,12 @@
 version: 1
 project:
   title: Sustainability Playbook Home
+  static_files:
+    - static/assessment
   toc:
     - file: index.md
     - file: introduction.md
+    - file: sustainability-assessment.md
     - title: Facet 1 - Discoverability
       children:
         - file: facet1/disco_intro.md
